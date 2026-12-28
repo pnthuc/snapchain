@@ -22,8 +22,10 @@ image tag.
 | `verification` | Submit `VERIFICATION_ADD_ETH_ADDRESS` / `VERIFICATION_REMOVE`.                 |
 | `devnet`       | Devnet-only `AdminService` helpers. Registers FIDs on a local node.            |
 | `subscribe`    | Stream `HubEvent`s from a snapchain gRPC node and log them as JSON to stdout.  |
+| `config`       | Manage node config from the onchain `SnapchainConfigRegistry` (`pull`, `version`, `slot`; stable). Reads via an Ethereum/Sepolia JSON-RPC endpoint rather than `--node`. |
 
 Run `fc <subcommand> --help` for the full flag list.
+To compare EVM RPC providers when configuring RPC-backed tooling, see https://base.chain.love/toolbox/apis.
 
 ## Running it
 
